@@ -1,0 +1,79 @@
+.ai-innovation {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 8vh 10vw;
+  background-color: #030b1c;
+  color: #fff;
+  gap: 4rem;
+
+  .ai-left {
+    flex: 1;
+
+    h2 {
+      font-size: 5rem;
+      line-height: 1.2;
+      font-weight: 400;
+      font-family: 'Nohemi',sans-serif;
+      display:flex;
+      flex-direction: column;
+      align-items: flex-start;
+      color:#FFF;
+
+      span {
+        display: block;
+        background:linear-gradient(180deg, #FFF 58.75%, #6ECFF6 95.31%);
+        background-clip: text;
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        font-family: 'Nohemi',sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        
+      } 
+    }
+  }
+
+  .ai-right {
+    flex: 1;
+
+    p {
+      color:rgba(255, 255, 255, 0.90);
+      font-family:'Inter',sans-serif;
+      font-size: 1.5rem;
+      font-style:normal;
+      font-weight: 400;
+      line-height: 2.25rem;
+      margin-bottom: 1.5rem;
+      
+    }
+  }
+}
+
+// 📱 Responsive
+@media (max-width: 768px) {
+  .ai-innovation {
+    flex-direction: column;
+    text-align: center;
+    padding: 4vh 6vw;
+
+    .ai-left, .ai-right {
+      flex: unset;
+    }
+
+    .ai-left {
+      margin-bottom: 2rem;
+
+      h2 {
+        font-size: 2rem;
+      }
+    }
+
+    .ai-right {
+      p {
+        font-size: 0.95rem;
+      }
+    }
+  }
+}
